@@ -1,0 +1,58 @@
+[
+  {
+    "product": "Laptop",
+    "category": "Electronics",
+    "price": 999.99,
+    "quantity": 45,
+    "rating": 4.5
+  },
+  {
+    "product": "Mouse",
+    "category": "Electronics",
+    "price": 29.99,
+    "quantity": 120,
+    "rating": 4.2
+  },
+  {
+    "product": "Keyboard",
+    "category": "Electronics",
+    "price": 79.99,
+    "quantity": 85,
+    "rating": 4.7
+  },
+  {
+    "product": "Monitor",
+    "category": "Electronics",
+    "price": 299.99,
+    "quantity": 60,
+    "rating": 4.6
+  },
+  {
+    "product": "Desk Chair",
+    "category": "Furniture",
+    "price": 199.99,
+    "quantity": 35,
+    "rating": 4.3
+  },
+  {
+    "product": "Desk Lamp",
+    "category": "Furniture",
+    "price": 49.99,
+    "quantity": 75,
+    "rating": 4.1
+  },
+  {
+    "product": "Notebook",
+    "category": "Office",
+    "price": 12.99,
+    "quantity": 200,
+    "rating": 4.4
+  },
+  {
+    "product": "Pen Set",
+    "category": "Office",
+    "price": 24.99,
+    "quantity": 150,
+    "rating": 4.0
+  }
+]
